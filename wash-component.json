@@ -1,7 +1,10 @@
 {
   "id": "wash-pro-next-automation",
   "kind": "component",
-  "name": { "ru": "Автоматизация", "en": "Automation" },
+  "name": {
+    "ru": "Автоматизация",
+    "en": "Automation"
+  },
   "description": {
     "ru": "Публикации, Telegram, MCP и legacy Modules.",
     "en": "Publications, Telegram, MCP, and legacy Modules."
@@ -13,43 +16,86 @@
   "repository": "https://github.com/WASH-PRO-NEXT/wash-pro-next-automation",
   "dependencies": [],
   "minPlatformVersion": "0.1.0",
-  "compatibility": ["dynamic-api", "pyorchestrator"],
+  "compatibility": [
+    "dynamic-api",
+    "pyorchestrator"
+  ],
   "menu": [
     {
-      "section": { "slug": "automation", "title": { "ru": "Автоматизация", "en": "Automation" }, "order": 80 },
+      "section": {
+        "slug": "automation",
+        "title": {
+          "ru": "Автоматизация",
+          "en": "Automation"
+        },
+        "order": 80
+      },
       "item": {
         "path": "/info-messages",
-        "label": { "ru": "Публикации", "en": "Publications" },
+        "label": {
+          "ru": "Публикации",
+          "en": "Publications"
+        },
         "icon": "Newspaper",
         "admin": true,
         "order": 1
       }
     },
     {
-      "section": { "slug": "automation", "title": { "ru": "Автоматизация", "en": "Automation" }, "order": 80 },
+      "section": {
+        "slug": "automation",
+        "title": {
+          "ru": "Автоматизация",
+          "en": "Automation"
+        },
+        "order": 80
+      },
       "item": {
         "path": "/telegram",
-        "label": { "ru": "Telegram", "en": "Telegram" },
+        "label": {
+          "ru": "Telegram",
+          "en": "Telegram"
+        },
         "icon": "Bot",
         "admin": true,
         "order": 2
       }
     },
     {
-      "section": { "slug": "automation", "title": { "ru": "Автоматизация", "en": "Automation" }, "order": 80 },
+      "section": {
+        "slug": "automation",
+        "title": {
+          "ru": "Автоматизация",
+          "en": "Automation"
+        },
+        "order": 80
+      },
       "item": {
         "path": "/mcp",
-        "label": { "ru": "MCP сервер", "en": "MCP server" },
+        "label": {
+          "ru": "MCP сервер",
+          "en": "MCP server"
+        },
         "icon": "Cpu",
         "admin": true,
         "order": 3
       }
     },
     {
-      "section": { "slug": "automation", "title": { "ru": "Автоматизация", "en": "Automation" }, "order": 80 },
+      "section": {
+        "slug": "automation",
+        "title": {
+          "ru": "Автоматизация",
+          "en": "Automation"
+        },
+        "order": 80
+      },
       "item": {
         "path": "/modules",
-        "label": { "ru": "Модули", "en": "Modules" },
+        "label": {
+          "ru": "Модули",
+          "en": "Modules"
+        },
         "icon": "Blocks",
         "admin": true,
         "order": 4
@@ -60,8 +106,15 @@
   "permissions": [
     {
       "id": "Automation.Manage",
-      "label": { "ru": "Управление автоматизацией", "en": "Manage automation" },
+      "label": {
+        "ru": "Управление автоматизацией",
+        "en": "Manage automation"
+      },
       "group": "Automation"
     }
-  ]
+  ],
+  "ui": {
+    "entry": "ui/src/index.ts",
+    "host": "dashboard-plugin-loader"
+  }
 }
